@@ -9,7 +9,7 @@
     ".": "./src/index.ts"
   },
   "scripts": {
-    "lint": "eslint src",
+    "lint": "eslint --ext .ts,.tsx src",
     "typecheck": "tsc --noEmit",
     "clean": "rm -rf .turbo dist"
   },
