@@ -1,0 +1,30 @@
+# deps
+node_modules/
+.pnpm-store/
+
+# build
+dist/
+.next/
+out/
+.turbo/
+*.tsbuildinfo
+
+# env
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# test / coverage
+coverage/
+.vitest-cache/
+
+# editor / os
+.DS_Store
+.idea/
+.vscode/
+Thumbs.db
+
+# supabase
+supabase/.branches
+supabase/.temp
